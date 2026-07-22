@@ -1,0 +1,2 @@
+<h4>This project demonstrates how to use **Shapash** to make Machine Learning models interpretable and explain their predictions in Python. It covers **SmartExplainer**, **SmartPredictor**, feature importance, and prediction explanations using a Random Forest Regression model. The project helps understand Explainable AI (XAI) by showing why a model makes specific predictions through interactive visualizations and insights.
+</h4>
